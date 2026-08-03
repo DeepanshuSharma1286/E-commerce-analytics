@@ -179,7 +179,7 @@ def compute_kpis(transactions,time_series):
     total_orders=len(transactions)
     avg_order_value=total_revenue/total_orders if total_orders else 0
     active_customers=transactions['customer_id'].nunique()
-    mtd_revenue=time_series.set_index('date').resample('M')['revenue'].sum().iloc[-1]
+    mtd_revenue=time_series.set_index('date').resample('ME')['revenue'].sum().iloc[-1]
     return {"Total Revenue":total_revenue,"Orders":total_orders,"AOV":avg_order_value,"Active Customers":active_customers,"MTD Revenue":mtd_revenue}
 
 def plot_correlation_matrix(customers,transactions):
