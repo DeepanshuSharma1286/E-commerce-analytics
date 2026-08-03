@@ -40,7 +40,7 @@ An interactive **E-commerce Analytics Dashboard** built using **Python, Streamli
 
 This visualization tracks revenue growth and customer conversion trends over time, helping identify business performance and seasonal patterns.
 
-![Revenue & Conversion Trends](screenshots/Revenue&Conversion_Trends.png)
+![Revenue & Conversion Trends](screenshots/Revenue_Conversion_Trends.png)
 
 ---
 
