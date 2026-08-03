@@ -143,4 +143,4 @@ E-commerce-analytics
 
 **Deepanshu Sharma**
 
-If you found this project useful, consider giving it a ⭐ on GitHub.
+B.Tech in Information Technology
